@@ -1,0 +1,729 @@
+
+/* =====================================
+   PALETA DE CORES
+===================================== */
+
+:root {
+    --fundo: #05030a;
+    --cartao: #1a102c;
+    --borda: #340b75;
+
+    --destaque: #6244e9;
+    --destaque-claro: #7577ff;
+    --destaque-hover: #A5CEFF;
+
+    --texto: #F1F5FC;
+    --texto-secundario: #A3B1C6;
+    --texto-suave: #7789A3;
+
+    --sombra: #2d16ffaf;
+}
+
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 5%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid var(--borda);
+}
+
+.logo {
+    font-size: 30px;
+    margin: 30px 0 0 0;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+    color: var(--texto-secundario);
+}
+
+.contato {
+    border: 1px solid #304663;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.contato:hover {
+    border-color: var(--destaque);
+    color: var(--destaque-claro);
+}
+
+
+/* =====================================
+   APRESENTAÇÃO
+===================================== */
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-texto {
+    width: 48%;
+    z-index: 2;
+    padding: 45px 0;
+}
+
+.categoria {
+    color: var(--destaque-claro);
+    font-size: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 10vw, 55px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    color: var(--texto-secundario);
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+    background: var(--destaque);
+    color: var(--fundo);
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: var(--destaque-claro);
+    transform: translateY(-3px);
+}
+
+.hero-imagem {
+    width: 50%;
+    height: 830px;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+.hero-imagem img {
+    height: 95%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: bottom right;
+    filter: drop-shadow(0 0 20px var(--sombra));
+}
+
+
+/* =====================================
+   PORTFÓLIO
+===================================== */
+
+.portfolio {
+    padding: 0 0 60px;
+}
+
+.portfolio h2 {
+    font-size: 30px;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+.categorias {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.categorias a {
+    border: 1px solid var(--borda);
+    color: #C2CEE0;
+    background: var(--cartao);
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.categorias a:hover {
+    border-color: var(--destaque);
+    color: var(--destaque-claro);
+}
+
+
+/* =====================================
+   CARTÕES DE PROJETOS
+===================================== */
+
+.projetos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--destaque);
+}
+
+.card-imagem {
+    height: 400px;
+    overflow: hidden;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card-imagem video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card:hover .card-imagem img {
+    transform: scale(1.05);
+}
+
+.card-conteudo {
+    padding: 18px;
+}
+
+.card-categoria {
+    color: var(--destaque-claro);
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.card h3 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--texto-secundario);
+    margin-bottom: 20px;
+}
+
+.card-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--borda);
+    padding-top: 14px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.card-link:hover {
+    color: var(--destaque-claro);
+}
+
+.seta {
+    color: var(--destaque);
+    font-size: 40px;
+}
+
+
+/* =====================================
+   PÁGINAS INTERNAS DOS PROJETOS
+===================================== */
+
+.pagina-projeto {
+    padding: 60px 0;
+    min-height: 70vh;
+}
+
+.voltar {
+    display: inline-block;
+    color: var(--destaque-claro);
+    font-size: 12px;
+    margin-bottom: 40px;
+}
+
+.voltar:hover {
+    color: var(--destaque-hover);
+}
+
+.pagina-projeto h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 15px;
+    letter-spacing: -2px;
+}
+
+.descricao-projeto {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.projetos-galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.projetos-galeria img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--borda);
+    display: block;
+}
+
+.projeto-item {
+    background: var(--cartao);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid var(--borda);
+}
+
+.projeto-item h3 {
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.projeto-item p {
+    color: var(--texto-secundario);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    border-top: 1px solid var(--borda);
+    padding: 40px 0 20px;
+}
+
+.footer-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 40px;
+}
+
+footer h2 {
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.footer-contato {
+    font-size: 25px;
+    color: var(--texto-secundario);
+    line-height: 1;
+}
+
+.footer-contato a:hover {
+    color: var(--destaque-claro);
+}
+
+.footer-final {
+    border-top: 1px solid var(--borda);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--texto-suave);
+    font-size: 20px;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 0 6%;
+    }
+
+    header {
+        height: 65px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .hero-texto {
+        width: 100%;
+        padding-bottom: 0;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .card-imagem {
+        height: 190px;
+    }
+
+    .footer-conteudo {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-final {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .projetos-galeria {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES
+===================================== */
+
+@media (max-width: 700px) {
+
+    /* CONFIGURAÇÕES GERAIS */
+
+    body {
+        padding: 0 6%;
+    }
+
+
+    /* CABEÇALHO */
+
+    header {
+        height: 65px;
+        border-bottom: 2px solid var(--borda);
+    }
+
+    .logo {
+        font-size: 12px;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .contato {
+        font-size: 11px;
+        padding: 8px 14px;
+    }
+
+
+    /* APRESENTAÇÃO */
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        overflow: hidden;
+    }
+
+    .hero-texto {
+        width: 100%;
+        padding: 35px 0 10px;
+    }
+
+    .categoria {
+        font-size: 10px;
+        margin-bottom: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(30px, 8vw, 40px);
+        line-height: 1.05;
+        letter-spacing: -1px;
+        margin-bottom: 12px;
+    }
+
+    .descricao {
+        font-size: 12px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+    }
+
+    .botao {
+        font-size: 12px;
+        padding: 10px 16px;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 5px 0 35px;
+    }
+
+    .hero-imagem img {
+        width: 100%;
+        height: auto;
+        max-height: 260px;
+        object-fit: contain;
+        object-position: center;
+    }
+
+
+    /* PORTFÓLIO */
+
+    .portfolio {
+        padding: 0 0 40px;
+    }
+
+    .portfolio h2 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .categorias {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .categorias a {
+        font-size: 11px;
+        padding: 9px 5px;
+        text-align: center;
+        white-space: nowrap;
+    }
+
+
+    /* CARTÕES DE PROJETOS */
+
+    .projetos {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .card {
+        border-radius: 12px;
+    }
+
+    .card-imagem {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .card-imagem img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-conteudo {
+        padding: 12px;
+    }
+
+    .card-categoria {
+        font-size: 9px;
+        margin-bottom: 7px;
+    }
+
+    .card h3 {
+        font-size: 19px;
+        margin-bottom: 7px;
+    }
+
+    .card p {
+        font-size: 12px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .card-link {
+        font-size: 11px;
+        padding-top: 12px;
+    }
+
+    .seta {
+        font-size: 25px;
+    }
+
+
+    /* PÁGINAS INTERNAS */
+
+    .pagina-projeto {
+        padding: 35px 0;
+    }
+
+    .voltar {
+        font-size: 11px;
+        margin-bottom: 25px;
+    }
+
+    .pagina-projeto h1 {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .descricao-projeto {
+        font-size: 12px;
+        margin-bottom: 25px;
+    }
+
+    .projetos-galeria {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .projeto-item {
+        padding: 12px;
+    }
+
+    .projeto-item h3 {
+        font-size: 15px;
+    }
+
+    .projeto-item p {
+        font-size: 12px;
+    }
+
+
+    /* RODAPÉ */
+
+    footer {
+        padding: 30px 0 15px;
+    }
+
+    .footer-conteudo {
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 30px;
+    }
+
+    footer h2 {
+        font-size: 25px;
+    }
+
+    .footer-contato {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .footer-final {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 11px;
+        padding-top: 15px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUENOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    body {
+        padding: 0 5%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-imagem img {
+        max-height: 220px;
+    }
+
+    .categorias a {
+        font-size: 10px;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+
+}
