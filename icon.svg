@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 72.64px;
+        fill: #fff;
+        font-family: "Edo SZ";
+      }
+    </style>
+  </defs>
+  <rect id="Retângulo_1" data-name="Retângulo 1" width="128" height="128" rx="24" ry="24"/>
+  <text id="G" class="cls-1" transform="translate(15.58 105.199) scale(2.108)">G</text>
+</svg>
