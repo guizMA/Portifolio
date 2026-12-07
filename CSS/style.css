@@ -727,3 +727,34 @@ footer h2 {
     }
 
 }
+
+
+
+
+
+
+.header-direita {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.idioma {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.idioma button {
+    background: transparent;
+    border: none;
+    color: #9995aa;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.idioma button:hover {
+    color: #b99aff;
+}

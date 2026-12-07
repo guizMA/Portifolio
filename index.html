@@ -8,8 +8,8 @@
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <title>Guilherme Mendes | Portfólio</title>
 
-    <!-- Conexão com o arquivo CSS -->
     <link rel="stylesheet" href="CSS/style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -21,12 +21,21 @@
         </a>
 
         <nav>
-            <a href="#portfolio">PORTFÓLIO CRIATIVO</a>
+            <a href="#portfolio" data-i18n="nav">PORTFÓLIO CRIATIVO</a>
         </nav>
 
-        <a href="mailto:guilhermemendesamarall@gmail.com" class="contato">
-            Contato ↗
-        </a>
+        <div class="header-direita">
+            <div class="idioma">
+                <button type="button" onclick="mudarIdioma('pt')">PT</button>
+                <button type="button" onclick="mudarIdioma('en')">EN</button>
+                <button type="button" onclick="mudarIdioma('es')">ES</button>
+            </div>
+
+            <a href="mailto:guilhermemendesamarall@gmail.com"
+                class="contato" data-i18n="contato">
+                Contato ↗
+            </a>
+        </div>
     </header>
 
 
@@ -37,20 +46,20 @@
 
             <div class="hero-texto">
 
-                <p class="categoria">
+                <p class="categoria" data-i18n="hero_categoria">
                     Artista digital & criador de mundos
                 </p>
 
-                <h1>
+                <h1 data-i18n="hero_titulo">
                     Transformando ideias em realidade.
                 </h1>
 
-                <p class="descricao">
+                <p class="descricao" data-i18n="hero_descricao">
                     Sou Guilherme Mendes. Entre traços, movimento
                     e novas dimensões, dou forma à imaginação.
                 </p>
 
-                <a href="#portfolio" class="botao">
+                <a href="#portfolio" class="botao" data-i18n="hero_botao">
                     Explore meus trabalhos →
                 </a>
 
@@ -71,26 +80,33 @@
         <!-- PORTFÓLIO -->
         <section class="portfolio" id="portfolio">
 
-            <p class="categoria">Explore mais</p>
+            <p class="categoria" data-i18n="portfolio_categoria">
+                Explore mais
+            </p>
 
-            <h2>Um universo de possibilidades.</h2>
+            <h2 data-i18n="portfolio_titulo">
+                Um universo de possibilidades.
+            </h2>
 
             <div class="categorias">
 
-                <a target="_blank!" href="https://www.behance.net/gallery/259177211/drawings">
+                <a target="_blank" href="https://www.behance.net/gallery/259177211/drawings"
+                    data-i18n="categoria_desenhos">
                     Desenhos digitais ↗
                 </a>
 
-                <a target="_blank!" href="https://www.behance.net/gallery/259176977/animations">
-                    
+                <a target="_blank" href="https://www.behance.net/gallery/259176977/animations"
+                    data-i18n="categoria_animacoes">
                     Animações ↗
                 </a>
 
-                <a target="_blank!" href="https://www.behance.net/gallery/259177223/3d-models?share=1">
+                <a target="_blank" href="https://www.behance.net/gallery/259177223/3d-models?share=1"
+                    data-i18n="categoria_modelos">
                     Modelos 3D ↗
                 </a>
 
-                <a target="_blank!" href="https://store.steampowered.com/app/3257230/Guiz/">
+                <a target="_blank" href="https://store.steampowered.com/app/3257230/Guiz/"
+                    data-i18n="categoria_jogos">
                     Jogos ↗
                 </a>
 
@@ -100,33 +116,33 @@
             <!-- CARTÕES DOS PROJETOS -->
             <div class="projetos">
 
-
                 <!-- DESENHOS -->
                 <article class="card">
 
                     <div class="card-imagem">
                         <img
                             src="imagens/desenho.png"
-                            target="_blank
                             alt="Projeto de desenho digital"
                         >
                     </div>
 
                     <div class="card-conteudo">
 
-                        <p class="card-categoria">
+                        <p class="card-categoria" data-i18n="desenhos_categoria">
                             Arte e ilustração
                         </p>
 
-                        <h3>Desenhos digitais</h3>
+                        <h3 data-i18n="desenhos_titulo">Desenhos digitais</h3>
 
-                        <p>
+                        <p data-i18n="desenhos_descricao">
                             Personagens, cenários e histórias que
                             começam com um traço e ganham vida.
                         </p>
 
-                        <a target="_blank" href="https://www.behance.net/gallery/259177211/drawings" class="card-link">
-                            Explorar mais
+                        <a target="_blank"
+                            href="https://www.behance.net/gallery/259177211/drawings"
+                            class="card-link">
+                            <span data-i18n="explorar">Explorar mais</span>
                             <span class="seta">↗</span>
                         </a>
 
@@ -147,18 +163,20 @@
 
                     <div class="card-conteudo">
 
-                        <p class="card-categoria">
+                        <p class="card-categoria" data-i18n="animacoes_categoria">
                             Movimento
                         </p>
 
-                        <h3>Animações</h3>
+                        <h3 data-i18n="animacoes_titulo">Animações</h3>
 
-                        <p>
+                        <p data-i18n="animacoes_descricao">
                             Da primeira ideia ao storyboard, transformando conceitos e dando vida a todas as ideias.
                         </p>
 
-                        <a target="_blank!" href="https://www.behance.net/gallery/259176977/animations" class="card-link">
-                            Explorar mais
+                        <a target="_blank"
+                            href="https://www.behance.net/gallery/259176977/animations"
+                            class="card-link">
+                            <span data-i18n="explorar">Explorar mais</span>
                             <span class="seta">↗</span>
                         </a>
 
@@ -179,19 +197,21 @@
 
                     <div class="card-conteudo">
 
-                        <p class="card-categoria">
+                        <p class="card-categoria" data-i18n="modelos_categoria">
                             Formas e dimensões
                         </p>
 
-                        <h3>Modelos 3D</h3>
+                        <h3 data-i18n="modelos_titulo">Modelos 3D</h3>
 
-                        <p>
+                        <p data-i18n="modelos_descricao">
                             Da primeira malha ao último detalhe.
                             Objetos e universos criados para todos os tipos de projetos.
                         </p>
 
-                        <a target="_blank" href="https://www.behance.net/gallery/259177223/3d-models?share=1" class="card-link">
-                            Explorar mais
+                        <a target="_blank"
+                            href="https://www.behance.net/gallery/259177223/3d-models?share=1"
+                            class="card-link">
+                            <span data-i18n="explorar">Explorar mais</span>
                             <span class="seta">↗</span>
                         </a>
 
@@ -203,27 +223,29 @@
                 <!-- JOGOS -->
                 <article class="card">
 
-           <div class="card-imagem">
-    <video autoplay muted loop playsinline>
-        <source src="imagens/jogo.mp4" type="video/mp4">
-        Seu navegador não suporta vídeos.
-    </video>
-</div>
+                    <div class="card-imagem">
+                        <video autoplay muted loop playsinline>
+                            <source src="imagens/jogo.mp4" type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                    </div>
 
                     <div class="card-conteudo">
 
-                        <p class="card-categoria">
+                        <p class="card-categoria" data-i18n="jogos_categoria">
                             Criação de mundos
                         </p>
 
-                        <h3>Jogos</h3>
+                        <h3 data-i18n="jogos_titulo">Jogos</h3>
 
-                        <p>
-                           Criando mundos, desenvolvendo histórias e construindo experiências que transportam jogadores para além da realidade.
+                        <p data-i18n="jogos_descricao">
+                            Criando mundos, desenvolvendo histórias e construindo experiências que transportam jogadores para além da realidade.
                         </p>
 
-                        <a target="_blank" href="https://store.steampowered.com/app/3257230/Guiz/" class="card-link">
-                            Explorar mais
+                        <a target="_blank"
+                            href="https://store.steampowered.com/app/3257230/Guiz/"
+                            class="card-link">
+                            <span data-i18n="explorar">Explorar mais</span>
                             <span class="seta">↗</span>
                         </a>
 
@@ -245,11 +267,11 @@
 
             <div>
 
-                <p class="categoria">
+                <p class="categoria" data-i18n="footer_categoria">
                     Pronto para criar algo?
                 </p>
 
-                <h2>
+                <h2 data-i18n="footer_titulo">
                     Vamos criar algo incrível?
                 </h2>
 
@@ -257,7 +279,7 @@
 
             <div class="footer-contato">
 
-                <strong>Contato</strong><br>
+                <strong data-i18n="contato">Contato</strong><br>
 
                 <a href="mailto:guilhermemendesamarall@gmail.com">
                     guilhermemendesamarall@gmail.com
@@ -269,9 +291,11 @@
 
         <div class="footer-final">
 
-            <p>© Guilherme Mendes — Portfólio Criativo</p>
+            <p data-i18n="footer_direitos">
+                © Guilherme Mendes — Portfólio Criativo
+            </p>
 
-            <p>
+            <p data-i18n="footer_assinatura">
                 Design, criatividade e tecnologia.
             </p>
 
