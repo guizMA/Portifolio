@@ -40,6 +40,11 @@ const traducoes = {
         footer_titulo: "Vamos criar algo incrível?",
         footer_direitos: "© Guilherme Mendes — Portfólio Criativo",
         footer_assinatura: "Design, criatividade e tecnologia."
+
+        sbdg_categoria: "Design gráfico",
+        sbdg_titulo: "SBDG",
+        sbdg_descricao: "Designs feitos para o Instagram da empresa SBDG.",
+
     },
 
     en: {
@@ -81,6 +86,12 @@ const traducoes = {
         footer_titulo: "Let's create something amazing?",
         footer_direitos: "© Guilherme Mendes — Creative Portfolio",
         footer_assinatura: "Design, creativity and technology."
+
+
+        sbdg_categoria: "Graphic design",
+        sbdg_titulo: "SBDG",
+        sbdg_descricao: "Designs created for SBDG company's Instagram.",
+
     },
 
     es: {
@@ -122,6 +133,11 @@ const traducoes = {
         footer_titulo: "¿Creamos algo increíble?",
         footer_direitos: "© Guilherme Mendes — Portafolio Creativo",
         footer_assinatura: "Diseño, creatividad y tecnología."
+
+        sbdg_categoria: "Diseño gráfico",
+        sbdg_titulo: "SBDG",
+        bdg_descricao: "Diseños realizados para el Instagram de la empresa SBDG.",
+
     }
 
 };
