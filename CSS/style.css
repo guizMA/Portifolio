@@ -700,6 +700,19 @@ footer h2 {
 }
 
 
+.card-imagem a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.card-imagem img,
+.card-imagem video {
+    cursor: pointer;
+}
+
+
+
 /* =====================================
    CELULARES PEQUENOS
 ===================================== */
