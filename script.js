@@ -39,7 +39,7 @@ const traducoes = {
         footer_categoria: "Pronto para criar algo?",
         footer_titulo: "Vamos criar algo incrível?",
         footer_direitos: "© Guilherme Mendes — Portfólio Criativo",
-        footer_assinatura: "Design, criatividade e tecnologia."
+        footer_assinatura: "Design, criatividade e tecnologia.",
 
         sbdg_categoria: "Design gráfico",
         sbdg_titulo: "SBDG",
@@ -85,7 +85,7 @@ const traducoes = {
         footer_categoria: "Ready to create something?",
         footer_titulo: "Let's create something amazing?",
         footer_direitos: "© Guilherme Mendes — Creative Portfolio",
-        footer_assinatura: "Design, creativity and technology."
+        footer_assinatura: "Design, creativity and technology.",
 
 
         sbdg_categoria: "Graphic design",
@@ -132,7 +132,7 @@ const traducoes = {
         footer_categoria: "¿Listo para crear algo?",
         footer_titulo: "¿Creamos algo increíble?",
         footer_direitos: "© Guilherme Mendes — Portafolio Creativo",
-        footer_assinatura: "Diseño, creatividad y tecnología."
+        footer_assinatura: "Diseño, creatividad y tecnología.",
 
         sbdg_categoria: "Diseño gráfico",
         sbdg_titulo: "SBDG",
